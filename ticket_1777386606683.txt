@@ -1,0 +1,4 @@
+PNR: 8e993790
+Journey: Ahmedabad to Vadodara
+Seat: [0,0]
+Fare: 100.0

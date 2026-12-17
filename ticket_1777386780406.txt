@@ -1,0 +1,4 @@
+PNR: 7ae29e02
+Journey: Jamnagar to Ahmedabad
+Seat: [2,0]
+Fare: 0.0

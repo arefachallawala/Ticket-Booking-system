@@ -1,0 +1,4 @@
+PNR: cbe1b0e2
+Journey: Ahmedabad to Vadodara
+Seat: [2,4]
+Fare: 200.0

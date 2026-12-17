@@ -1,0 +1,4 @@
+PNR: 2f225e8d
+Journey: Jamnagar to Vadodara
+Seat: [2,1]
+Fare: 0.0

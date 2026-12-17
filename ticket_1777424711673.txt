@@ -1,0 +1,4 @@
+PNR: 1a24edfc
+Journey: Jamnagar to Bhuj
+Seat: [3,3]
+Fare: 1000.0

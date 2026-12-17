@@ -1,0 +1,4 @@
+PNR: 7100e77c
+Journey: Rajkot to Bhuj
+Seat: [1,0]
+Fare: 550.0

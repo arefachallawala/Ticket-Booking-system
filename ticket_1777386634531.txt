@@ -1,0 +1,4 @@
+PNR: 0ac4d415
+Journey: Ahmedabad to Anand
+Seat: [2,4]
+Fare: 0.0

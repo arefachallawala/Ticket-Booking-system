@@ -1,0 +1,4 @@
+PNR: d168c484
+Journey: Rajkot to Vadodara
+Seat: [1,0]
+Fare: 0.0

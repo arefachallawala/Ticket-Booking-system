@@ -1,0 +1,4 @@
+PNR: 6701b598
+Journey: Ahmedabad to Vadodara
+Seat: [3,2]
+Fare: 200.0

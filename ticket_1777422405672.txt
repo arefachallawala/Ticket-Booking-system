@@ -1,0 +1,4 @@
+PNR: 4c2d2d51
+Journey: Rajkot to Surat
+Seat: [1,2]
+Fare: 0.0

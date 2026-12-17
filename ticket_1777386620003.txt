@@ -1,0 +1,4 @@
+PNR: 2610d3e7
+Journey: Ahmedabad to Surat
+Seat: [4,0]
+Fare: 300.0

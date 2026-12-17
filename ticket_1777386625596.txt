@@ -1,0 +1,4 @@
+PNR: 068d0276
+Journey: Ahmedabad to Bhuj
+Seat: [3,1]
+Fare: 1200.0
